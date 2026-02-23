@@ -1,0 +1,6 @@
+{
+  "source": "mock",
+  "rootCause": "Navigation assertion failed. Page did not reach expected URL.",
+  "suggestion": "Check login credentials or ensure redirect happens before assertion.",
+  "originalError": "Error: expect(page).toHaveURL(expected) failed\n\nExpected pattern: /inventory/\nReceived string:  \"https://www.saucedemo.com/\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveURL\" with timeout 5000ms\n    9 × unexpected value \"https://www.saucedemo.com/\""
+}
